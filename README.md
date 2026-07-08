@@ -35,7 +35,7 @@ Este proyecto fue desarrollado aplicando conceptos de programación como funcion
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/luciaferrau18-beep/NOMBRE-DEL-REPOSITORIO.git
+git clone https://github.com/luciaferrau18-beep/Libros.git
 ```
 
 2. Ingresar a la carpeta del proyecto:
