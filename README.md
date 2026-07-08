@@ -8,60 +8,27 @@
 
 // Comisión
 
-**K 1.3**
+K 1.3
 
 // Descripción general del sistema
 
-El Sistema de Gestión de Biblioteca es una aplicación desarrollada en Python que permite administrar el funcionamiento básico de una biblioteca mediante una interfaz de consola.
+El sistema de gestión de biblioteca es una aplicación desarrollada en Python que permite administrar usuarios, libros y préstamos.
 
-Entre sus principales funcionalidades se encuentran:
+El programa permite registrar usuarios, cargar libros, realizar préstamos, gestionar devoluciones y almacenar la información utilizando archivos de texto.
 
-- Registro de usuarios.
-- Registro de libros.
-- Gestión de préstamos y devoluciones.
-- Cálculo de multas por retraso en la devolución.
-- Almacenamiento de la información en archivos de texto para conservar los datos entre ejecuciones.
-
-Este proyecto fue desarrollado aplicando conceptos de programación como funciones, listas, manejo de archivos, estructuras de control y validación de datos.
+El proyecto aplica conceptos de programación como funciones, listas, estructuras de control y manejo de archivos.
 
 // Instrucciones de ejecución
 
-// Requisitos
+Para ejecutar el programa se debe contar con Python instalado.
 
-- Python 3.10 o superior.
+Pasos:
 
- Pasos para ejecutar el programa
-
-1. Clonar el repositorio:
-
-```bash
-git clone https://github.com/luciaferrau18-beep/Libros.git
-```
-
-2. Ingresar a la carpeta del proyecto:
-
-```bash
-cd NOMBRE-DEL-REPOSITORIO
-```
-
-3. Ejecutar el programa:
+1. Abrir la carpeta del proyecto.
+2. Ejecutar el archivo principal:
 
 ```bash
 python main.py
 ```
 
-Estructura del proyecto
-
-```
-.
-├── main.py
-├── README.md
-└── registros/
-    ├── usuarios.txt
-    ├── libros.txt
-    └── prestamos.txt
-```
-
-// Observaciones
-
-Los archivos de la carpeta `registros` almacenan la información de usuarios, libros y préstamos, permitiendo conservar los datos entre distintas ejecuciones del sistema.
+El sistema iniciará mostrando el menú principal desde donde se podrán utilizar las distintas funcionalidades.
